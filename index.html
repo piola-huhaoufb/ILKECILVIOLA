@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Woody's Mission</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Baloo+2:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="custom-cursor-body">
+
+    <!-- INTRO SCREEN -->
+    <div class="intro-screen" id="intro">
+        <div class="intro-background"></div>
+        <div class="intro-overlay"></div>
+        <div id="introStars"></div>
+        <div id="keyCursor">🔑</div>
+
+        <div class="intro-content">
+            <div class="intro-bubble">
+                <p id="typing-text"></p>
+            </div>
+
+            <div class="toy-box-scene" id="toyBoxScene">
+                <div class="confetti-burst" id="confettiBurst">
+                    <span>⭐</span><span>✨</span><span>🌟</span><span>⭐</span>
+                </div>
+                <div class="toy-box-back"></div>
+                <img src="viola-home.png" alt="Viola" class="intro-photo">
+                <div class="box-lid" id="boxLid"></div>
+                <div class="toy-box-front"></div>
+            </div>
+
+            <button id="startBtn">Let's Go!</button>
+        </div>
+    </div>
+
+    <!-- MAIN WEBSITE -->
+    <main id="mainWebsite">
+
+        <!-- HEADER -->
+        <header class="site-header cartoon-frame">
+            <img src="1.png" alt="Woody's Mission Header">
+        </header>
+
+        <!-- NAVBAR -->
+        <nav class="navbar cartoon-frame">
+            <a href="#home" class="nav-image">
+                <img src="2.png" alt="Home">
+            </a>
+
+            <!-- NAVBAR PEMBANGUNAN -->
+<a href="pembangunan.html" class="nav-image">
+    <img src="Woody’s Mission.png" alt="Pembangunan">
+</a>
+
+    <div class="dropdown-menu">
+        <a href="#konvensional">Pembangunan Konvensional</a>
+        <a href="#berkelanjutan">Pembangunan Berkelanjutan</a>
+    </div>
+</div>
+
+<div class="nav-dropdown">
+    <button class="dropdown-trigger" aria-expanded="false" aria-label="Buka menu SDGs">
+        <img src="3.png" alt="SDGs">
+    </button>
+
+    <div class="dropdown-menu">
+        <a href="analisis.html">Analisis</a>
+        <a href="solusi.html">Solusi</a>
+    </div>
+</div>
+</div>
+
+            
+<div class="nav-dropdown">
+    <button class="dropdown-trigger" aria-expanded="false" aria-label="Buka menu Kerja Sama">
+        <img src="4.png" alt="Kerja Sama">
+    </button>
+
+    <div class="dropdown-menu">
+        <a href="bilateral.html">Bilateral</a>
+        <a href="regional.html">Regional</a>
+        <a href="multilateral.html">Multilateral</a>
+    </div>
+</div>
+
+
+            <a href="about.html" class="nav-image">
+    <img src="5.png" alt="About">
+</a>
+
+            <a href="#sumber" class="nav-image">
+                <img src="6.png" alt="Sumber">
+            </a>
+        </nav>
+
+        <!-- HOME CHARACTER -->
+        <section id="home" class="home-section">
+            <div class="home-character">
+                <img src="viola-home.png" alt="Viola">
+                <div class="home-bubble">
+                    Wahh, kamu sampai deh! Ayo lihat-lihat.
+                </div>
+            </div>
+        </section>
+
+        <!-- SDGs CONTENT -->
+        <section id="sdgs" class="sdgs-section">
+
+            <!-- PENGERTIAN SDGs -->
+            <article id="pengertian" class="sdgs-content pastel-box pengertian-box">
+                <h2>Pengertian SDGs</h2>
+
+                <div class="pengertian-layout">
+                    <div class="section-text">
+                        <p>
+                            Sustainable Development Goals (SDGs) atau Tujuan Pembangunan Berkelanjutan adalah 17 tujuan global yang dibuat oleh Perserikatan Bangsa-Bangsa (PBB) untuk menciptakan kehidupan yang lebih baik dan berkelanjutan bagi semua orang.
+                        </p>
+
+                        <p>
+                            SDGs mulai diterapkan pada tahun 2015 dan memiliki target untuk dicapai pada tahun 2030. Tujuan ini mencakup berbagai masalah, seperti kemiskinan, pendidikan, kesehatan, kesetaraan, lingkungan, dan ekonomi.
+                        </p>
+
+                        <p>
+                            Melalui SDGs, setiap negara diajak untuk bekerja sama dalam mengatasi berbagai masalah dunia agar kehidupan masyarakat menjadi lebih baik tanpa merusak lingkungan untuk generasi yang akan datang.
+                        </p>
+                    </div>
+
+                    <div class="pengertian-image">
+                        <img src="logosdgs.png" alt="Logo SDGs" class="sdgs-logo">
+                    </div>
+                </div>
+            </article>
+
+            <!-- 17 KARTU SDGs -->
+            <article id="sdgsCardsSection" class="sdgs-content flip-section pastel-box cards-box">
+                <h2>Kenali 17 Tujuan SDGs!</h2>
+
+                <p class="flip-instruction">
+                    Yuk, klik setiap kartu untuk mengetahui arti dari masing-masing tujuan SDGs!
+                </p>
+
+                <div class="sdgs-card-grid" id="sdgsCards"></div>
+            </article>
+
+            <!-- TUJUAN SDGs -->
+            <article id="tujuan" class="sdgs-content pastel-box tujuan-box">
+                <h2>Tujuan SDGs</h2>
+
+                <div class="section-text">
+                    <p>
+                        Tujuan utama SDGs adalah menciptakan kehidupan yang lebih baik, adil, dan sejahtera bagi semua orang. SDGs berusaha mengatasi berbagai masalah yang terjadi di dunia, seperti kemiskinan, kelaparan, kurangnya pendidikan, dan kerusakan lingkungan.
+                    </p>
+
+                    <p>
+                        Selain itu, SDGs juga mengajak setiap negara untuk menggunakan sumber daya secara bijak dan menjaga lingkungan agar generasi sekarang maupun generasi yang akan datang tetap bisa hidup dengan baik.
+                    </p>
+
+                    <p>
+                        Untuk mencapai tujuan tersebut, diperlukan kerja sama dari pemerintah, masyarakat, sekolah, perusahaan, dan berbagai pihak lainnya.
+                    </p>
+                </div>
+            </article>
+
+            <!-- BUKU INTERAKTIF -->
+            <article class="sdgs-content book-section pastel-box book-box">
+                <h2>SDGs untuk Kemajuan Indonesia</h2>
+
+                <p class="book-instruction">
+                    Klik angka di samping buku untuk melihat bagaimana setiap tujuan SDGs dapat membantu perkembangan Indonesia.
+                </p>
+
+                <div class="book-tabs" id="bookTabs"></div>
+
+                <div class="sdgs-book">
+                    <div class="book-page left-page">
+                        <span class="page-number" id="pageNumber">SDG 1</span>
+
+                        <img src="sdgs1.png" alt="Logo SDG 1" id="goalImage">
+
+                        <h3 id="goalName">Tanpa Kemiskinan</h3>
+                    </div>
+
+                    <div class="book-page right-page">
+                        <h3 id="goalTitle">Tanpa Kemiskinan</h3>
+                        <p id="goalDescription"></p>
+                    </div>
+                </div>
+
+                <div class="book-controls">
+                    <button id="previousGoal" disabled>← Previous</button>
+                    <span id="bookCounter">1 / 17</span>
+                    <button id="nextGoal">Next →</button>
+                </div>
+            </article>
+
+            <!-- POSTER SDG 4 -->
+            <article class="sdgs-content poster-section pastel-box poster-box">
+                <h2>Poster SDGs Nomor 4 – Pendidikan Berkualitas</h2>
+
+                <p class="poster-caption">
+                    Yuk, lihat poster tentang pentingnya pendidikan berkualitas!
+                </p>
+
+                <div class="poster-image-wrap">
+                    <img src="Kel4_4Nadine, 6abby, 7Celine, 12Emma, 27Reta, 36Viola.png" alt="Poster SDGs Nomor 4: Pendidikan Berkualitas" class="poster-image">
+                </div>
+            </article>
+
+        </section>
+
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

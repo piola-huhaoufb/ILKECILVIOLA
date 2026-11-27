@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Pustaka - Woody's Mission</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="lkpd.css">
+</head>
+
+<body class="custom-cursor-body sumber-page">
+
+    <header class="site-header cartoon-frame">
+        <img src="1.png" alt="Woody's Mission" class="header-image">
+    </header>
+
+    <nav class="navbar cartoon-frame">
+        <a href="index.html" class="nav-image">
+            <img src="2.png" alt="Home">
+        </a>
+
+        <div class="nav-dropdown">
+            <div class="dropdown-trigger">
+                <img src="3.png" alt="SDGs">
+            </div>
+            <div class="dropdown-menu">
+                <a href="sdgs.html">SDGs</a>
+                <a href="analisis.html">Analisis</a>
+                <a href="solusi.html">Solusi</a>
+            </div>
+        </div>
+
+        <div class="nav-dropdown">
+            <div class="dropdown-trigger">
+                <img src="4.png" alt="Kerja Sama">
+            </div>
+            <div class="dropdown-menu">
+                <a href="bilateral.html">Bilateral</a>
+                <a href="regional.html">Regional</a>
+                <a href="multilateral.html">Multilateral</a>
+            </div>
+        </div>
+
+        <div class="nav-dropdown">
+            <div class="dropdown-trigger">
+                <img src="Woody’s Mission.png" alt="Pembangunan">
+            </div>
+            <div class="dropdown-menu">
+                <a href="pembangunan.html#konvensional">Pembangunan Konvensional</a>
+                <a href="pembangunan.html#berkelanjutan">Pembangunan Berkelanjutan</a>
+            </div>
+        </div>
+
+        <a href="about.html" class="nav-image">
+            <img src="5.png" alt="About">
+        </a>
+
+        <a href="sumber.html" class="nav-image">
+            <img src="6.png" alt="Sumber">
+        </a>
+    </nav>
+
+    <main class="sumber-container">
+
+        <h1>Daftar Pustaka</h1>
+        <p>
+            Berikut adalah sumber-sumber yang saya gunakan dalam pembuatan
+            website ini.
+        </p>
+
+        <h2>1. Sustainable Development Goals (SDGs)</h2>
+        <ul>
+            <li>
+                <a href="https://sdgs.bappenas.go.id/" target="_blank">
+                    Bappenas - Sustainable Development Goals
+                </a>
+            </li>
+            <li>
+                <a href="https://indonesia.un.org/id/sdgs/12/key-functions" target="_blank">
+                    United Nations Indonesia - SDG 12
+                </a>
+            </li>
+        </ul>
+
+        <h2>2. Pancasila</h2>
+        <ul>
+            <li>
+                <a href="https://bpip.go.id/" target="_blank">
+                    Badan Pembinaan Ideologi Pancasila (BPIP)
+                </a>
+            </li>
+        </ul>
+
+        <h2>3. Kerja Sama Bilateral</h2>
+        <ul>
+            <li>
+                <a href="https://kemlu.go.id/id/kebijakan/kerja-sama-bilateral" target="_blank">
+                    Kementerian Luar Negeri Republik Indonesia - Kerja Sama Bilateral
+                </a>
+            </li>
+            <li>
+                <a href="https://www.env.go.jp/earth/coop/coop/english/dialogue/japan_indonesia.html" target="_blank">
+                    Ministry of the Environment Japan - Japan-Indonesia Environmental Cooperation
+                </a>
+            </li>
+        </ul>
+
+        <h2>4. Kerja Sama Regional</h2>
+        <ul>
+            <li>
+                <a href="https://asean.org/book/asean-regional-action-plan-for-combating-marine-debris-in-the-asean-member-states-2021-2025-2/" target="_blank">
+                    ASEAN - Regional Action Plan for Combating Marine Debris
+                </a>
+            </li>
+            <li>
+                <a href="https://asean.org/launch-of-the-asean-regional-action-plan-for-combating-marine-debris-in-the-asean-member-states-2021-2025/" target="_blank">
+                    ASEAN - Launch of the Regional Action Plan
+                </a>
+            </li>
+        </ul>
+
+        <h2>5. Kerja Sama Multilateral</h2>
+        <ul>
+            <li>
+                <a href="https://unfccc.int/process-and-meetings/the-paris-agreement" target="_blank">
+                    United Nations - The Paris Agreement
+                </a>
+            </li>
+            <li>
+                <a href="https://www.peraturan.go.id/files/uu16-2016bt.pdf" target="_blank">
+                    Undang-Undang Republik Indonesia Nomor 16 Tahun 2016
+                </a>
+            </li>
+        </ul>
+
+    </main>
+
+    <footer class="sumber-footer">
+        <p>Woody's Mission | Belajar untuk Masa Depan yang Lebih Baik</p>
+    </footer>
+
+    <script>
+        const sumberDropdowns = document.querySelectorAll(".nav-dropdown");
+
+        sumberDropdowns.forEach(dropdown => {
+            const trigger = dropdown.querySelector(".dropdown-trigger");
+
+            trigger.addEventListener("click", function (event) {
+                event.stopPropagation();
+
+                sumberDropdowns.forEach(item => {
+                    if (item !== dropdown) {
+                        item.classList.remove("open");
+                    }
+                });
+
+                dropdown.classList.toggle("open");
+            });
+        });
+
+        document.addEventListener("click", function () {
+            sumberDropdowns.forEach(dropdown => {
+                dropdown.classList.remove("open");
+            });
+        });
+    </script>
+
+</body>
+</html>
